@@ -48,3 +48,30 @@ was runs.
 Identifies the player and score corresponding to the maximum individual
 high score in the dataset.
 📁 Project Structure
+
+IPL-2022-Data-Analysis/
+├── ipl-capstone-project.ipynb
+└── README.md
+
+
+
+🚀 How to Explore
+1. Open the notebook on Kaggle.
+2. Make sure the IPL CSV dataset is available in the notebook
+   environment.
+3. Run the notebook cells in order to view the analysis and
+   visualizations.
+📚 Learning Outcomes
+- Practiced Exploratory Data Analysis (EDA).
+- Worked with tabular data using Pandas and NumPy.
+- Created visualizations using Seaborn and Matplotlib.
+- Explored cricket match results, player performance, and venue
+  trends.
+- Practiced extracting insights from a real-world dataset.
+🔗 Project Platform
+Kaggle
+https://www.kaggle.com/code/adityasharma271004/ipl-capstone-project/edit
+
+🙌 Feedback
+Suggestions and feedback are welcome. Feel free to explore the project
+and share your thoughts!
